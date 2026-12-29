@@ -71,6 +71,18 @@
    "image": "evidence/w5-quill-1937-03-p5-jiggs-and-maggie.jpg",
    "transcript": "and Maggie Got Their Start — By MARTIN SHERIDAN\n[...] Thus \"Bringing Up Father\" was born and it has thrived to its present-day status, when Jiggs and Maggie are entering upon their twenty-seventh year of married life. Upon the 25th anniversary of his creation of the strip, George McManus was tendered a Congressional dinner in Washington, upsetting all precedent.\n[Earlier on the page, of McManus: \"the youngster who was to create 'Bringing Up Father' and set the whole world laughing.\"]\nCaption under the photograph: George McManus, who has put Jiggs and Maggie through their paces for 27 years, sharpens up his pencils for further laugh-making adventures.\nCaption under the cartoon: Things look sort of bad for Jiggs!",
    "confidence": "Proven"
+  },
+  {
+   "claim": "He carried the cane into old age, and it survives in a photograph taken at his grandfather's grave.",
+   "title": "Jiggs West at the grave of Zachariah and Miranda West, Harveys Point Cemetery",
+   "date": "undated; before March 2018",
+   "repository": "West family, supplied by Bob West",
+   "citation": "A family photograph given to the archive by Bob West on 28 December 2026. Who took it and when is not recorded; the bare trees put it in late autumn, winter or early spring. The cane's identification as the bull pizzle cane is the family's.",
+   "url": "",
+   "access": "family photograph, received 2026-12-28",
+   "image": "evidence/west-fs-jiggs-at-zachariah-west-grave.jpg",
+   "transcript": "No text in the photograph except the monument, which reads: WEST / Z. A. WEST / 1831 - 1909 / M. A. WEST / HIS WIFE / 1849 - 1926. A separate footstone in front of the base reads MOTHER.\n\nThe picture shows Lloyd \"Jiggs\" West, elderly, standing at the left of the stone with his right hand resting on top of it, grinning at the camera, in denim bib overalls, a grey fleece, dark glasses and a yellow-gold cap. In his left hand, planted on the ground, is a slender pale cane with a natural curve and a shaped handle. Behind him are other headstones, bare oaks, a small outbuilding and a red pickup on the cemetery track.",
+   "confidence": "Proven"
   }
  ],
  "ws-mary-belcher": [
@@ -929,6 +941,18 @@
    "image": "evidence/w4e-radio-tv-mirror-1958-garner-this-is-your-life.jpg",
    "transcript": "Caption under the photograph: \"Grateful for his success, Maverick's Jim Garner - here on This Is Your Life, with daughters Kimberly, Greta, and wife Lois - is helping another newcomer.\"\n[The photograph shows Garner on a couch with his wife and two daughters. Uncle Bill is not in it.]",
    "confidence": "Proven"
+  },
+  {
+   "claim": "His regiment's war diary names him among the officers wounded in the Death Valley fighting of 22 to 25 April 1951.",
+   "title": "5th RCT in Death Valley, 22-25 April 1951",
+   "date": "April 1951; reprinted 2010",
+   "repository": "24th Infantry Division Association",
+   "citation": "War diary of the 5th Regimental Combat Team for April 1951, posted by Al McAdoo of the 5th RCT and reprinted from Battle Stars by permission of Hugh W. Ruckdeschel; published in The Taro Leaf, volume 64 number 2, Spring 2010, pages 8 to 9. The capture is the whole page as read. This is the regiment's own account, written outside the family, and it names him by rank, surname and command.",
+   "url": "https://24thida.com/stories/mcadoo_valley_death.html",
+   "access": "open web, read 2026-12-28",
+   "image": "evidence/w10-24thida-mcadoo-death-valley-1951.jpg",
+   "transcript": "DEATH VALLEY 22-25 APRIL 1951\n\nThe enemy allowed \"A\" Battery to get on the road and then closed in with a fierce attack which stopped the column dead in its tracks. (Apparently the area was not made secure before an attempt was made to close station marching order [CSMO] could be executed.)\n\nThe enemy attack was driven in from the east and inflicted heavy casualties upon friendly units along the road. Major Walls, Regimental S-3 (Operations Officer) immediately rushed to this area and reported the situation to Col. Wilson the 5th RCT CO, who was then with the 2nd BN., 5th Tank Co., Co \"B\" 6th Tank BN was near UKHALGYE still in the valley.\n\nA platoon from the 5th Tank Co, commanded by Lt. Crockett was immediately dispatched to aid the Artillery while the 2nd BN hastily deployed its men on the remaining tanks and prepared to follow. (It was past 17:30 hours and daylight was fading on April 23, 1951).\n\nWhen Lt. Crockett reached the ambush area the situation was critical. Many were wounded, including: Lt. Fay the TACP, Capt. West CO Co. \"A\", Capt. Lamb, CO Co. \"F\" and Major Wells the RCT S-3 who later died of his wounds. The escape road to the south was blocked by damaged vehicles.\n\nLt. Fay had called in an air strike which broke up the initial enemy assault, but the cloud of smoke that was forming over the area combined with the growing dusk served to prevent further observation or aid from the air.\n\n[The diary continues with the withdrawal of the 2nd Battalion and the escape of the artillery over a trail scouted west by Colonel Stewart of the 555th Field Artillery, and closes with the April 1951 casualty figures: 317 wounded listed for April, 24 confirmed killed and 188 missing.]",
+   "confidence": "Proven"
   }
  ],
  "ws-robert-eugene-west-elder": [
@@ -1137,6 +1161,18 @@
    "image": "evidence/w5-mc1881-p295-kinmundy-west-entries.jpg",
    "transcript": "KINMUNDY TOWNSHIP.—[CONTINUED.]\nWest, C. H., Kinmundy, Sec. 23, Farmer and Breeder of Hereford Cattle, Delaware Co. Ind., 69\nRose Dillon, 23, Wife of C. H. West, Marion Co. Ill., 69\nWest, George, Kinmun'y, Retired Farmer, Montgom'ry Co. Pa., 69\nElizabeth, Brammer, Wife of Geo. West, Lawrence Co. O., 69\n[Both households settled in 1869 and were born outside Indiana's Hamilton County, where this family's Wests were. Nothing read ties them to Josiah's line. Recorded here only so a later wave does not mistake them for kin.]",
    "confidence": "Weak"
+  },
+  {
+   "claim": "The dates on his gravestone, read from a photograph of the stone itself.",
+   "title": "Gravestone of Z. A. West and M. A. West, Harveys Point Cemetery, Kell, Marion County, Illinois",
+   "date": "stone undated; photograph before March 2018",
+   "repository": "West family, supplied by Bob West",
+   "citation": "A family photograph of the monument, given to the archive by Bob West on 28 December 2026. The inscription was read from the image itself, not from an index or a transcription.",
+   "url": "",
+   "access": "family photograph, received 2026-12-28",
+   "image": "evidence/west-fs-jiggs-at-zachariah-west-grave.jpg",
+   "transcript": "WEST\nZ. A. WEST\n1831 - 1909\nM. A. WEST\nHIS WIFE\n1849 - 1926\n\n[separate footstone in front of the base] MOTHER",
+   "confidence": "Proven"
   }
  ],
  "ws-miranda-carter": [
