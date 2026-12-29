@@ -156,3 +156,35 @@ html .famphoto figcaption b{font:800 15.5px/1.2 var(--text);color:var(--ink)}
 html .famphoto .fs{display:block;margin-top:6px;font:400 12px/1.45 var(--type)}
 html .famphoto~.card,html .famphoto~.annstory{clear:none}
 @media (max-width:640px){html .famphoto{float:none;margin:6px 0 18px;transform:none;width:220px}}
+
+/* ---------- pictures on the inside pages (design round 2) ---------- */
+/* a person's portrait at the top of their page: publish-west.sh cuts it from a saved record and writes the caption */
+html .famphoto.portrait{position:relative;width:212px;transform:rotate(1.2deg)}
+html .famphoto.portrait img{border:2px solid var(--ink);filter:sepia(.14) contrast(1.03)}
+html .famphoto.portrait .chip{margin-left:6px;vertical-align:.15em}
+html .famphoto .ribbon{position:absolute;z-index:2;top:20px;left:-8px;font:400 10px/1 var(--board);letter-spacing:.1em;text-transform:uppercase;background:var(--clay-2);color:#fff;padding:6px 8px 5px}
+html a.chip.ann{text-decoration:none}
+/* the record that leads a story when there is no face to lead it */
+html .leadrec{margin:6px 0 22px;max-width:66ch;background:var(--chalk);border:1px solid var(--edge);border-radius:4px;padding:8px 8px 10px;box-shadow:0 2px 0 rgba(60,45,20,.1)}
+html .leadrec .leadimg{display:block;line-height:0;text-decoration:none;background:#ded4b9}
+html .leadrec img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover;object-position:50% 0;filter:sepia(.1)}
+html .leadrec figcaption{font:400 13.5px/1.5 var(--type);color:var(--soft);padding:9px 6px 0}
+html .leadrec figcaption b{font:800 15.5px/1.25 var(--text);color:var(--ink)}
+html .leadrec figcaption a.ann{text-decoration-color:currentColor;text-decoration-thickness:1px;color:var(--clay-2)}
+/* the stories page: every story as a ticket with its picture */
+html .sxlist{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:18px}
+html .sx{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:start;background:var(--chalk);border:1px solid var(--edge);border-left:8px solid var(--clay);border-radius:4px;padding:14px 16px 14px 14px;margin:0;box-shadow:0 2px 0 rgba(60,45,20,.1)}
+html .sxpic{display:block;background:#fff;border:1px solid var(--edge);padding:4px;line-height:0;transform:rotate(-1.2deg);box-shadow:0 2px 0 rgba(60,45,20,.12)}
+html .sxpic img{display:block;width:100%;height:108px;object-fit:cover;object-position:50% 20%;filter:sepia(.14)}
+html .sxpic img.sxdoc{object-position:50% 8%}
+html .sxpic:empty{display:none}
+html .sxkick{font:400 11.5px/1.3 var(--board);letter-spacing:.12em;text-transform:uppercase;color:var(--clay-2);margin:0 0 5px}
+html body.ar-page .sx h2{font:800 21px/1.18 var(--text);margin:0 0 6px}
+html .sx h2 a{color:var(--green);text-decoration:none}html .sx h2 a:hover{color:var(--clay-2);text-decoration:underline}
+html .sxfact{font:400 14.5px/1.5 var(--text);color:var(--ink);margin:0}
+html body.pg-stories .wrap{max-width:1100px}
+@media (max-width:640px){html .sxlist{grid-template-columns:minmax(0,1fr)}html .sx{grid-template-columns:76px minmax(0,1fr);gap:12px;padding:12px 12px 12px 10px}html .sxpic img{height:88px}
+ html .famphoto.portrait{float:right;width:132px;margin:2px 0 12px 16px}html .famphoto.portrait figcaption{font-size:12px}}
+/* a grade that opens a record is a small target: its touch area reaches 8px past the chip on every side, so it clears 24px without moving the line (measured in design round 2) */
+html a.chip{position:relative}
+html a.chip::after{content:"";position:absolute;inset:-8px -6px}
